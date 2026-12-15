@@ -9,6 +9,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0001-two-sum](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0162-find-peak-element) |
@@ -53,6 +54,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Ternary Search
@@ -75,4 +77,8 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
