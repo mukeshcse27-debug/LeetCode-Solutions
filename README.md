@@ -18,6 +18,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0283-move-zeroes](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Two Pointers
@@ -27,6 +28,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
