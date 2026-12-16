@@ -15,6 +15,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0704-binary-search) |
@@ -25,6 +26,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0011-container-with-most-water](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
 | ------- |
@@ -46,6 +48,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [2235-add-two-integers](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 ## Matrix
 |  |
