@@ -18,6 +18,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0162-find-peak-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0283-move-zeroes) |
@@ -37,11 +38,13 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | ------- |
 | [0088-merge-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 ## Binary Search
 |  |
 | ------- |
