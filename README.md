@@ -15,6 +15,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0088-merge-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0136-single-number](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
@@ -96,4 +97,8 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0053-maximum-subarray](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
