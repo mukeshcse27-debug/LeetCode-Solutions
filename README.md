@@ -33,6 +33,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -47,6 +48,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -106,4 +108,8 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 |  |
 | ------- |
 | [0136-single-number](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0136-single-number) |
+## Linked List
+|  |
+| ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 <!---LeetCode Topics End-->
