@@ -38,6 +38,7 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | [0283-move-zeroes](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
 |  |
 | ------- |
@@ -114,4 +115,5 @@ My java and DSA Sollution to LeetCode problems, organized for coding practice an
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mukeshcse27-debug/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 <!---LeetCode Topics End-->
